@@ -22,7 +22,7 @@ Your system will now fetch the PPA’s key. This enables your Ubuntu system to v
 
 [Learn more about Personal Package Archives here.](https://help.launchpad.net/Packaging/PPA)
 
-Now, go to 
+Now, go to [post-installation procedures](https://github.com/shihjay2/nosh-cs/wiki/Post-Installation-Procedures).
 
 ### Manual method
 
@@ -35,4 +35,4 @@ Now, go to
 **Step 4:** Go to the “nosh-cs” directory that was just created and type,
 <code>sh install.sh</code>
 
-Now, go to 
+Now, go to [post-installation procedures](https://github.com/shihjay2/nosh-cs/wiki/Post-Installation-Procedures). 
