@@ -22,6 +22,8 @@ Your system will now fetch the PPA’s key. This enables your Ubuntu system to v
 
 [Learn more about Personal Package Archives here.](https://help.launchpad.net/Packaging/PPA)
 
+Now, go to 
+
 ### Manual method
 
 **Step1:** Make sure you have all the [prequisites installed and running on your system](https://github.com/shihjay2/nosh-cs/wiki/Prerequisites).
@@ -32,3 +34,5 @@ Your system will now fetch the PPA’s key. This enables your Ubuntu system to v
 
 **Step 4:** Go to the “nosh-cs” directory that was just created and type,
 <code>sh install.sh</code>
+
+Now, go to 
