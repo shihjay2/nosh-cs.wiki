@@ -1,1 +1,1 @@
-Welcome to the nosh-cs wiki!
+Welcome to the **NOSH ChartingSystem wiki**!  Here, you will find instructions on how to install, configure, and use NOSH ChartingSystem to the uttermost.
