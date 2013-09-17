@@ -10,3 +10,5 @@ mysql, imap, mcrypt, imagick, gd, cli, curl, soap, pear, ssh<Br>
 5. PERL<br>
 6. Imagemagick<br>
 7. PDF ToolKit (pdftk)
+
+Once installed, you can proceed with the [NOSH installation](https://github.com/shihjay2/nosh-cs/wiki/Installation).
