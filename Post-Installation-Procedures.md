@@ -1,4 +1,4 @@
-Now that you have installed NOSH for the first time, type in <code>http://localhost/nosh</code>.
+Now that you have installed NOSH for the first time, type in <code>http://localhost/nosh</code> in your server's web browser.  
 
 You will be presented with a page called "Welcome to the NOSH ChartingSystem Installation".  Fill out all the required fields and then press "Install NOSH ChartingSystem" to begin.  If installation is successful, you will be logged in as <code>admin</code> and you can begin administering NOSH.
 
