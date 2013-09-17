@@ -24,9 +24,11 @@ Your system will now fetch the PPA’s key. This enables your Ubuntu system to v
 
 ### Manual method
 
-**Step 1:** [Download the latest file from GitHub](https://github.com/shihjay2/nosh-cs/archive/master.zip).
+**Step1:** Make sure you have all the 
 
-**Step 2:** Unzip the file to a directory of your choice.  Read the README.linux file to determine if you meet all the prerequisites prior to installation.
+**Step 2:** [Download the latest file from GitHub](https://github.com/shihjay2/nosh-cs/archive/master.zip).
 
-**Step 3:** Go to the “nosh-cs” directory that was just created and type,
+**Step 3:** Unzip the file to a directory of your choice.  Read the README.linux file to determine if you meet all the prerequisites prior to installation.
+
+**Step 4:** Go to the “nosh-cs” directory that was just created and type,
 <code>sh install.sh</code>
