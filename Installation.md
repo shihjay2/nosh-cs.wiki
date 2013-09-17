@@ -1,3 +1,6 @@
+NOSH is best installed on a Linux system, for security, speed, cost, and reliability.  You can attempt to install NOSH on a Mac or Windows system, but the following instructions are based on a Linux system.  For novice users, it is recommended that you install the [Ubuntu Desktop operating system](http://www.ubuntu.com/download/desktop) for ease of installation and use.  Furthermore, with Ubuntu, you get to install NOSH the easy way without worrying what other packages and applications you need to have before NOSH can be installed.
+
+
 There are 2 ways you can install NOSH ChartingSystem.
 
 [Ubuntu PPA Method](https://github.com/shihjay2/nosh-cs/wiki/_preview#ubuntu-ppa)<br>
