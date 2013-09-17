@@ -24,7 +24,7 @@ Your system will now fetch the PPA’s key. This enables your Ubuntu system to v
 
 ### Manual method
 
-**Step1:** Make sure you have all the 
+**Step1:** Make sure you have all the [prequisites installed and running on your system](https://github.com/shihjay2/nosh-cs/wiki/Prerequisites).
 
 **Step 2:** [Download the latest file from GitHub](https://github.com/shihjay2/nosh-cs/archive/master.zip).
 
