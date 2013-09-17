@@ -33,7 +33,7 @@ Now, go to [post-installation procedures](https://github.com/shihjay2/nosh-cs/wi
 
 **Step 2:** [Download the latest file from GitHub](https://github.com/shihjay2/nosh-cs/archive/master.zip).
 
-**Step 3:** Unzip the file to a directory of your choice.  Read the README.linux file to determine if you meet all the prerequisites prior to installation.
+**Step 3:** Unzip the file to a directory of your choice.
 
 **Step 4:** Go to the “nosh-cs” directory that was just created and type,
 <code>sh install.sh</code>
