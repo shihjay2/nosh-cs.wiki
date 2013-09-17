@@ -1,5 +1,5 @@
 The following are prerequisites to installing NOSH.  These need to be installed prior to installation of NOSH.
-If you are installing from the Ubuntu PPA method, you do not need to worry about this since it is automatically taken care of for you.  The names of these packages vary from Linux distribution to distribution, so refer to your distribution wiki for further details on how to install them.
+If you are installing from the [Ubuntu PPA Method](https://github.com/shihjay2/nosh-cs/wiki/Installation#ubuntu-ppa), you do not need to worry about this since it is automatically taken care of for you.  The names of these packages vary from Linux distribution to distribution, so refer to your distribution wiki for further details on how to install them.
 
 1. Apache web server (needs to be running during installation)<br>
 2. MySQL database.  Make sure you remember the root password.  This will be asked during the
