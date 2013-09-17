@@ -5,4 +5,4 @@ Updating NOSH is similar to installing NOSH for the first time.  There are two m
 
 Step 2: Type in <code>sudo apt-get install nosh-cs</code> to update NOSH.
 
-Step 3: In your server's browser, type in <code>http://localhost/nosh</code> to complete the install process.  Ensure you do not have anything else after "nosh", like index.php as this may skip to update process and cause database errors on the system.  To fix the errors, you just have have to you're in the command above.
+Step 3: In your server's browser, type in <code>http://localhost/nosh</code> to complete the install process.  Ensure you do not have anything else after "nosh", like index.php as this may skip to update process and cause database errors on the system.  To fix the errors, you just have  to enter in the command above.
