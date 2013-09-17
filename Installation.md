@@ -1,6 +1,6 @@
 There are 2 ways you can install NOSH ChartingSystem.
 
-[Ubuntu PPA Method](https://github.com/shihjay2/nosh-cs/wiki/_preview#ubuntu-ppa)
+[Ubuntu PPA Method](https://github.com/shihjay2/nosh-cs/wiki/_preview#ubuntu-ppa)<br>
 [Manual method](https://github.com/shihjay2/nosh-cs/wiki/_preview#manual-method)
 
 ## Ubuntu PPA
