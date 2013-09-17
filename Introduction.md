@@ -9,9 +9,13 @@ NOSH (New Open Source Health) ChartingSystem was developed by Michael Chen, MD; 
 **What is NOSH ChartingSystem about?**
 
 _Equal opportunity_ – Just as I believe that every medical provider needs a low-cost pen to write with, NOSH ChartingSystem is about giving medical providers an equal chance of getting an easy-to-use, robust, world-class electronic health record system.
+
 _The doctor comes first_ – NOSH ChartingSystem is about making the medical provider the priority of how the system works.  It starts by designing a user interface that makes sense to them (as opposed to the way an administrator, insurance company, or biller thinks).  After all, the medical provider provides their services to the patient!
+
 _Paying it forward_ – NOSH ChartingSystem is about open-ness and sharing with one another.  One of the benefits of being open-source is that the improvements and modifications made over time is shared back to all existing users.  We all share in making NOSH ChartingSystem the best electronic health record system on the planet.
+
 _Versatility and choice_ – NOSH ChartingSystem is all about choice.  It can be installed on a variety of server systems (but the best is Linux because of security and cost of maintenance).  The server can be a standalone computer or it can be installed in the cloud.  Once installed NOSH ChartingSystem can be used by any computer system (Windows, Mac, or Linux) as long as there is a network connection and a web browser (Google Chrome, Mozilla Firefox, or Safari are recommended, however).
+
 _Quality_ – NOSH ChartingSystem is built off of quality software components that have been used on the largest, proven, and most trusted internet service providers on the planet, such as Google, Facebook, Amazon, and Adobe.  The components I use are not a mystery (as most other electronic health record systems would like you to believe about in their products).
 
 **What is the history behind NOSH ChartingSystem?**
