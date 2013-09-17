@@ -3,8 +3,8 @@ NOSH is best installed on a Linux system, for security, speed, cost, and reliabi
 
 There are 2 ways you can install NOSH ChartingSystem.
 
-[Ubuntu PPA Method](https://github.com/shihjay2/nosh-cs/wiki/_preview#ubuntu-ppa)<br>
-[Manual method](https://github.com/shihjay2/nosh-cs/wiki/_preview#manual-method)
+[Ubuntu PPA Method](https://github.com/shihjay2/nosh-cs/wiki/Installation#ubuntu-ppa)<br>
+[Manual Method](https://github.com/shihjay2/nosh-cs/wiki/Installation#manual-method)
 
 ### Ubuntu PPA
 
