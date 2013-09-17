@@ -23,3 +23,10 @@ Your system will now fetch the PPA’s key. This enables your Ubuntu system to v
 [Learn more about Personal Package Archives here.](https://help.launchpad.net/Packaging/PPA)
 
 ### Manual method
+
+**Step 1:** Download the latest file in this folder to your system.
+
+**Step 2:** Unzip the file to a directory of your choice.  Read the README.linux file to determine if you meet all the prerequisites prior to installation.
+
+**Step 3:** Go to the “nosh-cs” directory that was just created and type,
+<code>sh install.sh</code>
