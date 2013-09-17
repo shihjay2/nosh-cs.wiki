@@ -20,4 +20,6 @@ Your system will now fetch the PPA’s key. This enables your Ubuntu system to v
 **Step 4:** Now you’re ready to start installing software from the PPA!
 <code>sudo apt-get install nosh-cs</code>
 
+[Learn more about Personal Package Archives here.](https://help.launchpad.net/Packaging/PPA)
+
 ## Manual method
