@@ -1,11 +1,11 @@
 ### General Setup
-When you click on "Setup" on the top header or "Modify Clinic Settings" on the dashboard, you will be in the Setup page for NOSH.  This is where you can specify the following (click on the link for specific caveats to each heading):
+When you click on "Setup" on the top header or "Modify Clinic Settings" on the dashboard, you will be in the Setup page for NOSH.  This is where you can specify the following:
 * Practice Location
 * [Practice Information](https://github.com/shihjay2/nosh-cs/wiki/Administering-NOSH#practice-information)
 * Practice Logo
-* Fax Services
+* [Fax Service](https://github.com/shihjay2/nosh-cs/wiki/Administering-NOSH#fax-service)
 * Practice Billing Information
-* Extensions
+* [Extensions](https://github.com/shihjay2/nosh-cs/wiki/Administering-NOSH#extensions)
 * CPT Code database
 * Updating the database
 
