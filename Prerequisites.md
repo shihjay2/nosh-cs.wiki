@@ -9,6 +9,7 @@ NOSH ChartingSystem installation. (needs to be running during installation)<br>
 mysql, imap, mcrypt, imagick, gd, cli, curl, soap, pear, ssh<Br>
 5. PERL<br>
 6. Imagemagick<br>
-7. PDF ToolKit (pdftk)
+7. PDF ToolKit (pdftk)<br>
+8. SSH server
 
 Once installed, you can proceed with the [NOSH installation, Manual Method](https://github.com/shihjay2/nosh-cs/wiki/Installation#manual-method).
