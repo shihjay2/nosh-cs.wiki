@@ -8,7 +8,7 @@ Very occasionally, there may be an update that prohibits further processing to t
 
 **Step 1:** To get this script, go to any directory of your choosing in the server when you have installed NOSH Charting system.
 
-**Step 2:** In the terminal window, type in <code>wget https://raw.github.com/shihjay2/nosh-cs/master/updaterepair.sh</code>.  This will download the BASH script that will grab the latest update script in GitHub, thus repairing your NOSH automatic update script.
+**Step 2:** In the terminal window, type in <code>wget https://raw.github.com/shihjay2/nosh-cs/master/updaterepair.sh</code>.  This will download the BASH script that will grab the latest update script in GitHub.
 
 **Step 3:** Make sure the script is executable.  <code>chmod +x updaterepair.sh</code>
 
