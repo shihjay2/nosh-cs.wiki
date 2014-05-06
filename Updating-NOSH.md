@@ -3,6 +3,11 @@ Updating NOSH is similar to installing NOSH for the first time.  There are two m
 ### Version 1.8.0 and higher
 NOSH ChartingSystem is now updated automatically by comparing its version to the most current commit/version on GitHub (shihjay2/nosh-core).  Any updates with automatically processed in the background.  The updates are run nightly based on the frequency of the noshbackup cron.d script (default is set to every night at midnight).
 
+### Prevent updates from running automatically.
+If you have your own specialized code in NOSH ChartingSystem, there may be a chance that the automatic updates will overwrite your own code.  To prevent this from happening, remove the following line from the noshbackup file (located in the root directory for NOSH):
+
+<code>wget --no-check-certificate -O - -q -t 1 localhost/nosh/update_system</code>
+
 ### Repairing the update script
 Very occasionally, there may be an update that prohibits further processing to the update script (usually due to a script error).  If that occurs, make sure you have the updaterepair.sh script in your server and run it.
 
