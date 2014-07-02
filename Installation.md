@@ -29,7 +29,7 @@ Now, go to [post-installation procedures](https://github.com/shihjay2/nosh-cs/wi
 
 ### Manual method
 
-**Step1:** Make sure you have all the [prequisites installed and running on your system](https://github.com/shihjay2/nosh-cs/wiki/Prerequisites).
+**Step 1:** Make sure you have all the [prequisites installed and running on your system](https://github.com/shihjay2/nosh-cs/wiki/Prerequisites).
 
 **Step 2:** [Download the latest file from GitHub](https://github.com/shihjay2/nosh-cs/archive/master.zip).
 
@@ -39,3 +39,23 @@ Now, go to [post-installation procedures](https://github.com/shihjay2/nosh-cs/wi
 <code>sh install.sh</code>
 
 Now, go to [post-installation procedures](https://github.com/shihjay2/nosh-cs/wiki/Post-Installation-Procedures). 
+
+### What happens if the installation process gets messed up and I can't get into https://localhost/nosh?  
+
+**Caution:** This is only for the situation where you are installing NOSH for the first time and you have not entered any patient data yet.  Doing these following commands will permanently erase all of your database and patient files!!!
+
+**Step 1:** If you are installing from the [Ubuntu PPA Method](https://github.com/shihjay2/nosh-cs/wiki/Installation#ubuntu-ppa), type:
+<code>sudo apt-get remove nosh-cs</code>
+
+**Step 2:** For both installation methods, type:
+<code>sudo rm -rf /noshdocuments
+mysql -u <mysql root username> -p<mysql password></code>
+
+If your documents directory that you entered is different than <code>/noshdocuments</code>, then enter the appropriate directory name.
+In the mysql promt, type:
+<code>DROP DATABASE nosh;
+exit</code>
+
+**Step 3:** Install NOSH again with one of the above methods.
+
+
