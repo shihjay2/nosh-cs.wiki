@@ -48,11 +48,11 @@ Now, go to [post-installation procedures](https://github.com/shihjay2/nosh-cs/wi
 <code>sudo apt-get remove nosh-cs</code>
 
 **Step 2:** For both installation methods, type:
-<code>sudo rm -rf /noshdocuments
+<code>sudo rm -rf /noshdocuments<br>
 mysql -u <mysql root username> -p<mysql password></code>
 
 If your documents directory that you entered is different than <code>/noshdocuments</code>, then enter the appropriate directory name.
-In the mysql promt, type:
+In the mysql prompt, type:
 <code>DROP DATABASE nosh;
 exit</code>
 
