@@ -47,15 +47,18 @@ Now, go to [post-installation procedures](https://github.com/shihjay2/nosh-cs/wi
 **Step 1:** If you are installing from the [Ubuntu PPA Method](https://github.com/shihjay2/nosh-cs/wiki/Installation#ubuntu-ppa), type:
 <code>sudo apt-get remove nosh-cs</code>
 
-**Step 2:** For both installation methods, type:
-<code>sudo rm -rf /noshdocuments<br>
-mysql -u <mysql root username> -p<mysql password></code>
+**Step 1:** For both installation methods, going forward, type the following commands to delete the documents directory and it's subdirectories:  If your documents directory that you entered is different than <code>/noshdocuments</code>, then enter the appropriate directory name.
 
-If your documents directory that you entered is different than <code>/noshdocuments</code>, then enter the appropriate directory name.
-In the mysql prompt, type:
-<code>DROP DATABASE nosh;
-exit</code>
+<code>sudo rm -rf /noshdocuments<code>
 
-**Step 3:** Install NOSH again with one of the above methods.
+**Step 2:** Then delete the NOSH database.
+<code>mysql -u <mysql root username> -p<mysql password></code>
+
+**Step 3:** In the mysql prompt, type:
+<code>DROP DATABASE nosh;</code>
+
+<code>exit</code>
+
+**Step 5:** Install NOSH again with one of the above methods.
 
 
