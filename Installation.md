@@ -45,14 +45,16 @@ Now, go to [post-installation procedures](https://github.com/shihjay2/nosh-cs/wi
 **Caution:** This is only for the situation where you are installing NOSH for the first time and you have not entered any patient data yet.  Doing these following commands will permanently erase all of your database and patient files!!!
 
 **Preparation step for Ubuntu users:** If you are installing from the [Ubuntu PPA Method](https://github.com/shihjay2/nosh-cs/wiki/Installation#ubuntu-ppa), type:
+
 <code>sudo apt-get remove nosh-cs</code>
 
 **Step 1:** For both installation methods, going forward, type the following commands to delete the documents directory and it's subdirectories:  If your documents directory that you entered is different than <code>/noshdocuments</code>, then enter the appropriate directory name.
 
 <code>sudo rm -rf /noshdocuments<code>
 
-**Step 2:** Then delete the NOSH database.
-<code>mysql -u <mysql root username> -p<mysql password></code>
+**Step 2:** Then delete the NOSH database (MYSQLROOTUSER is typcally <code>root</code>; make sure there is not space between <code>-p</code> and the MYSQLPASSWORD.
+
+<code>mysql -u MYSQLROOTUSER -pMYSQLPASSWORD</code>
 
 **Step 3:** In the mysql prompt, type:
 <code>DROP DATABASE nosh;</code>
