@@ -4,7 +4,7 @@ If you are installing from the [Ubuntu PPA Method](https://github.com/shihjay2/n
 1. Apache web server (needs to be running during installation)<br>
 2. MySQL database.  Make sure you remember the root password.  This will be asked during the
 NOSH ChartingSystem installation. (needs to be running during installation)<br>
-3. PHP 5.2 and higher<br>
+3. PHP 5.4 and higher<br>
 4. The following PHP modules installed and enabled: <br>
 mysql, imap, mcrypt, imagick, gd, cli, curl, soap, pear, ssh<Br>
 5. PERL<br>
