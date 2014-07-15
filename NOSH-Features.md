@@ -33,6 +33,7 @@
 * Vaccine documentation and inventory tracking
 * Ability to create tags for encounters, messages, and documents
 * Ability to query your patients based on age, gender, issues, diagnoses, medications, supplements, and tags
+* HEDIS (Healthcare Effectiveness Data and Information Set) monitoring of core measures on a per-practice or per-chart basis
 
 ####Patient Portal features:
 * Secure messaging to the provider or the provider's assistant(s)
