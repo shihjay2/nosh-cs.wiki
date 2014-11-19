@@ -1,5 +1,5 @@
 ## Introduction
-NOSH ChartingSystem has an FHIR-based RESTful API.  For more details about FHIR, [refer to this documentation](http://www.hl7.org/implement/standards/fhir/).  For authentication, a provider or patient can access your electronic health data if you have an HIEofOne single-sign-on account.  Authentication is performed via [OAuth 2.0] (http://oauth.net/2/) specifications.  Once authenticated successfully, a one-time access token (which expires after 2 hours) is returned via JSON as in this following example.
+NOSH ChartingSystem has an FHIR-based RESTful API.  For more details about FHIR, [refer to this documentation](http://www.hl7.org/implement/standards/fhir/).  For authentication, a provider or patient can edit/access  electronic health data stored in your NOSH ChartingSystem instance if you have an HIEofOne single-sign-on account.  Authentication is performed via [OAuth 2.0] (http://oauth.net/2/) specifications.  Once authenticated successfully, a one-time access token (which expires after 2 hours) is returned via JSON as in this following example.
 ```json
 {
     "token": "eyJhbGciOiJSUzI1NiJ9.eyJleHAiOjE0MTY0NDIxNDYsImF1ZCI6WyI3YjkzNzQ4Mi0zYjg5LTQ2MGQtOTE4Yy1hZDM3NGNkMDZlMDgiXSwiaXNzIjoiaHR0cDpcL1wvMTYyLjI0My4xMTEuMTg6ODA4MFwvb3BlbmlkLWNvbm5lY3Qtc2VydmVyLXdlYmFwcFwvIiwianRpIjoiOGEwNDBjMzItMjE0Zi00NWUxLTg0YWUtOTA3NDkyMjgzYW",
