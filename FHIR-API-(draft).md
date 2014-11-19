@@ -31,3 +31,76 @@ Furthermore, you will need to specify your HTTP header field (X-Auth-Token) with
     "code": 401
 }
 ```
+
+A successful call such as `https://<dns-of-server>/nosh/fhir/v1/Patient/1` will return this JSON:
+
+```json
+{
+    "resourceType": "Patient",
+    "text": {
+        "status": "generated",
+        "div": ""
+    },
+    "identifier": [{
+        "use": "usual",
+        "label": "MRN",
+        "system": "urn:oid:1.2.36.146.595.217.0.1",
+        "value": 1,
+        "period": {
+            "start": "2014-11-19"
+        },
+        "assigner": {
+            "display": "Test Clinic"
+        }
+    }],
+    "name": [{
+        "use": "official",
+        "family": ["Klown"],
+        "given": ["Krusty"]
+    }, {
+        "use": "usual",
+        "given": ["Nick"]
+    }],
+    "telecom": [{
+        "use": "home",
+        "value": "(503) 234-1120",
+        "system": "phone"
+    }],
+    "gender": {
+        "coding": [{
+            "system": "http:\/\/hl7.org\/fhir\/v3\/AdministrativeGender",
+            "code": "M",
+            "display": "Male"
+        }]
+    },
+    "birthdate": "2010-07-29",
+    "deceasedBoolean": false,
+    "address": [{
+        "use": "home",
+        "line": ["123 Main Street"],
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97202"
+    }],
+    "contact": [{
+        "relationship": [{
+            "coding": [{
+                "system": "http:\/\/hl7.org\/fhir\/patient-contact-relationship",
+                "code": "Mother"
+            }]
+        }],
+        "name": {
+            "family": ["Crabtree"],
+            "given": ["Evelyn"]
+        },
+        "telecom": [{
+            "system": "phone",
+            "value": "(503) 234-1120"
+        }]
+    }],
+    "managingOrganization": {
+        "reference": "Organization\/1"
+    },
+    "active": true
+}
+```
