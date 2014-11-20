@@ -42,7 +42,7 @@ Furthermore, you will need to specify your HTTP header field (X-Auth-Token) with
 }
 ```
 
-A successful call such as `https://<dns-of-server>/nosh/fhir/v1/Patient/1` will return this JSON:
+A successfully authenticated call such as `https://<dns-of-server>/nosh/fhir/v1/Patient/1` will return this JSON:
 
 ```json
 {
