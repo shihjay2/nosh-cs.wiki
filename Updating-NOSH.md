@@ -22,6 +22,6 @@ Very occasionally, there may be an update that prohibits further processing to t
 ### Upgrading PHP
 NOSH ChartingSystem requires PHP 5.4 or greater.  If you are using Ubuntu 12.04 LTS, there is a pretty good chance that you are running PHP 5.3 and you need to either upgrade to 14.04 LTS (which is highly recommended due to security updates) or add a PPA <code>sudo add-apt-repository ppa:ondrej/php5</code> then 
 
-<code>sudo apt-get update
+<code>sudo apt-get update</code>
 
-sudo apt-get upgrade</code>
+<code>sudo apt-get upgrade</code>
