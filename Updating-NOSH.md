@@ -8,6 +8,16 @@ If you have your own specialized code in NOSH ChartingSystem, there may be a cha
 
 <code>wget --no-check-certificate -O - -q -t 1 localhost/nosh/update_system</code>
 
+### Update Apache configuration file if you are not able to run FHIR API commands.
+
+**Step 1:** To get this script, go to any directory of your choosing in the server when you have installed NOSH Charting system.
+
+**Step 2:** In the terminal window, type in <code>wget https://raw.github.com/shihjay2/nosh-cs/master/updateapacheconf.sh</code>.  This will download the BASH script that will grab update the configuration files for the Apache web server.
+
+**Step 3:** Make sure the script is executable.  <code>chmod +x updateapacheconf.sh</code>
+
+**Step 4:** Run the script as root.  <code>sudo bash updateapacheconf.sh</code>
+
 ### Repairing the update script
 Very occasionally, there may be an update that prohibits further processing to the update script (usually due to a script error).  If that occurs, make sure you have the updaterepair.sh script in your server and run it.
 
