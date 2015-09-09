@@ -26,7 +26,7 @@ Click on "Configure consent screen":
 Fill in the fields as shown below (Email address will be pre-populated to your Gmail account) and press "Save":
 ![](http://noshchartingsystem.com/Google7e.png)
 
-Select "Other" and name the profile as "NOSH" or anything you like.  Click "Create":
+Fill in the fields as shown below.  Select "Web Application" and name the profile as "NOSH" or anything you like.  Click "Create":
 ![](http://noshchartingsystem.com/Google8.png)
 
 You'll be presented with a screen that shows the Client ID and Client Secret.  Close the dialog box and you'll be presented with a list of profiles.  Click on the Download icon on the right hand side.  You will then save this .json file on your computer.
