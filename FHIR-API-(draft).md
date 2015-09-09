@@ -28,7 +28,7 @@ An unsuccessful authentication attempt will result in this returned JSON:
 ## URLs
 URL operations are defined like this:
 
-`https://<dns-of-server>/nosh/fhir/v1/<name-of-resource>/<id>`
+`https://<dns-of-server>/nosh/fhir/<name-of-resource>/<id>`
 
 Where `<name-of-resource>` refers to a resource [defined here] (http://www.hl7.org/implement/standards/fhir/resourcelist.html).
 
