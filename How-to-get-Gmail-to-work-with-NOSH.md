@@ -14,7 +14,7 @@ Name it anything you like (example is NOSH).  Select "Yes" and click on "I agree
 ![](http://noshchartingsystem.com/Google3.png)
 
 # Set Credentials
-After your NOSH project is created, you'll be presented with the screen below.  On the left hand menu, click on "Credentials":
+After your NOSH project is created, you'll be presented with the screen below.  On the left hand menu, click on "APIs & auth" and then "Credentials":
 ![](http://noshchartingsystem.com/Google4.png)
 
 Click on "Add credentials" and select "OAuth 2.0 client ID":
