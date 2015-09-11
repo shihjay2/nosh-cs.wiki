@@ -32,13 +32,7 @@ Fill in the fields as shown below.  Select "Web Application" and name the profil
 You'll be presented with a screen that shows the Client ID and Client Secret.  Close the dialog box and you'll be presented with a list of profiles.  Click on the Download icon on the right hand side.  You will then save this .json file on your computer.  Remember where you saved it because you'll need to upload it next!
 ![](http://noshchartingsystem.com/Google9e.png)
 
-Open up a text file, copy the entire contents of the file.
+# Upload to NOSH
+If this is your first installation of NOSH, go to you NOSH installation (ie `https://mynosh.org/nosh`) and it will automatically take you to the NOSH ChartingSystem GMail Integration Setup Page. Click on the "upload it here" link and select the .json file you just saved and you're done.  You'll be taken to the remainder of the installation file.  Make sure that when you enter the Gmail username in the installation page that it matches the the Gmail account that you have created the client ID and secret.
 
-Open up a terminal where NOSH resides and enter the following commands:
-
-`cd /noshdocuments/nosh-cs`
-`sudo nano .google`
-
-Paste the text in the file and save and change owners so it can be read by NOSH (mileage may vary depending on the Linux distribution you use).
-
-`sudo chown www-data:www-data .google`
+If you are updating your Google client ID an secret, go to `https://mynosh.org/nosh/google_start` to update your file.
