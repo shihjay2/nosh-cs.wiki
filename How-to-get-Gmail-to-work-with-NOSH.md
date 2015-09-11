@@ -1,5 +1,5 @@
 # Introduction
-In order for your NOSH ChartingSystem installation to send appointment reminder and notification emails to your patients, you will first need to set up a dedicated Gmail account with Google.  You can create one here.  Once your Gmail account is created, you will then need to get a "Client ID" and "Client Secret" tied to your NOSH ChartingSystem.  This is done through Google's Oauth2 (OpenID Connect) authentication mechanism.  
+In order for your NOSH ChartingSystem installation to send appointment reminder and notification emails to your patients, you will first need to set up a dedicated Gmail account with Google.  You can create one here.  Once your Gmail account is created, you will then need to get a "Client ID" and "Client Secret" tied to your NOSH ChartingSystem.  This is done through Google's Oauth2 (OpenID Connect) authentication mechanism.  If you are a NOSH in the Cloud user since this is already installed for you, go to this step.
 
 # Access the Google Developers Console
 The Google Developers Console is available from [https://console.developers.google.com](https://console.developers.google.com).  You need to log in as your Gmail account here.
@@ -36,3 +36,6 @@ You'll be presented with a screen that shows the Client ID and Client Secret.  C
 If this is your first installation of NOSH, go to you NOSH installation (ie `https://mynosh.org/nosh`) and it will automatically take you to the NOSH ChartingSystem GMail Integration Setup Page. Click on the "upload it here" link and select the .json file you just saved and you're done.  You'll be taken to the remainder of the installation file.  Make sure that when you enter the Gmail username in the installation page that it matches the the Gmail account that you have created the client ID and secret.
 
 If you are updating your Google client ID an secret, go to `https://mynosh.org/nosh/google_start` to update your file.
+
+# Offline access
+Login as the Administrator user and you will be prompted to login to Google to allow offline access (this will allow NOSH to send emails such as appointment reminders in the background).  You only need to do this once and you're set!
